@@ -1,0 +1,6 @@
+packs.db
+backups/
+.venv/
+__pycache__/
+*.pyc
+*.pyo

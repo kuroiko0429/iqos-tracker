@@ -1,0 +1,111 @@
+/* Gruvbox Dark Theme */
+
+Screen {
+    background: #282828;
+    color: #ebdbb2;
+}
+
+Tabs {
+    background: #3c3836;
+    color: #a89984;
+}
+
+Tab {
+    color: #ebdbb2;
+}
+
+Tab.-active {
+    background: #504945;
+    color: #fabd2f;
+    text-style: bold;
+}
+
+Input {
+    background: #3c3836;
+    border: tall #504945;
+    color: #ebdbb2;
+}
+
+Input:focus {
+    border: tall #fabd2f;
+}
+
+Button {
+    background: #504945;
+    color: #ebdbb2;
+    border: none;
+    text-style: bold;
+    margin: 1;
+}
+
+Button.-variant-primary {
+    background: #d79921;
+    color: #282828;
+}
+
+Button.-variant-success {
+    background: #b8bb26;
+    color: #282828;
+}
+
+Button.-variant-error {
+    background: #cc241d;
+    color: #ebdbb2;
+}
+
+Button:hover {
+    background: #fabd2f;
+    color: #282828;
+}
+
+Button.-active {
+    background: #d3869b;
+}
+
+DataTable {
+    background: #282828;
+    color: #ebdbb2;
+    margin-top: 1;
+}
+
+DataTable > .datatable--header {
+    background: #3c3836;
+    color: #fabd2f;
+}
+
+DataTable > .datatable--cursor {
+    background: #504945;
+}
+
+#brand_name {
+    color: #b8bb26;
+    text-style: bold;
+    margin: 1 0;
+}
+
+#status_message, #history_status, #settings_status {
+    margin: 1 0;
+}
+
+.success {
+    color: #b8bb26;
+}
+
+.error {
+    color: #fb4934;
+}
+
+.period-buttons {
+    height: 3;
+    content-align: center middle;
+}
+
+.cost-label {
+    text-style: bold;
+    color: #8ec07c;
+    margin: 1 0;
+}
+
+#chart_container {
+    height: 100%;
+}
